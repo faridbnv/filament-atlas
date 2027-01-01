@@ -1,0 +1,1 @@
+import{in as e,un as t,vn as n}from"./state-DCTw2DTb.js";import{Qn as r,Tr as i,b as a,kr as o}from"./stand-Q54EfGhD.js";var s=t({__name:`Result`,props:{stand:{},words:{}},setup(t){return(s,c)=>(n(),e(`span`,{class:i([`res`,t.stand])},o(t.words??r(a)(t.stand)),3))}});export{s as t};

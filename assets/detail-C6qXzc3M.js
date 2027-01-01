@@ -1,0 +1,1 @@
+import{Dt as e,Ot as t,Tt as n}from"./stand-Q54EfGhD.js";var r=e(e=>t(e,`The material's details`)),i=(e,t)=>r(n(e,`m/${t}`));export{i as t};
