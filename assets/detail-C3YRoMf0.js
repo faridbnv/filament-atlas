@@ -1,0 +1,1 @@
+import{Dt as e,Et as t,wt as n}from"./stand-BYIfWXGc.js";var r=t(t=>e(t,`The material's details`)),i=(e,t)=>r(n(e,`m/${t}`));export{i as t};
